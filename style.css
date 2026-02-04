@@ -1,0 +1,111 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body {
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+   display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+#calculateBtn{
+  width: 100px;
+  height: 100px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #6C5CE7;
+  color: white;
+  border: none;
+  margin-right: 400px;
+}
+
+.remote {
+  width: 260px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 30px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.screen {
+  background: #cfc7bd;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+.screen.on {
+  background-color: #0f0;
+  color: black;
+}
+
+
+.screen-top,
+.screen-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.temp {
+  font-size: 60px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.temp span {
+  font-size: 20px;
+}
+
+.round-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: #eee;
+  font-weight: bold;
+  cursor: pointer;
+}
+}
+
+.power {
+  background: #ddd;
+ 
+}
+
+.plus-minus {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  button {
+  width: 48%;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  font-size: 22px;
+  background: #eee;
+  cursor: pointer;
+}
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  button {
+  height: 35px;
+  border: none;
+  border-radius: 6px;
+  background: #e6e6e6;
+  font-size: 12px;
+  cursor: pointer;
+}
+}
+

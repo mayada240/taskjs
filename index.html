@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="remote">
+      <div class="screen">
+        <div class="screen-top">
+          <div id="mode"><span>AUTO</span></div>
+          <div id="fanSpeed"><span>FAN</span></div>
+        </div>
+
+        <div class="temp" id="temperature"><span>°C</span></div>
+
+        <div class="screen-bottom"></div>
+      </div>
+
+      <div class="round-buttons">
+        <button>OK</button>
+        <button class="power" onclick="toggleFan()">
+          <i class="fa-solid fa-power-off"></i>
+        </button>
+        <button>O</button>
+      </div>
+
+      <div class="plus-minus">
+        <button onclick="decreaseTemp()">-</button>
+        <button onclick="increaseTemp()">+</button>
+      </div>
+
+      <div class="buttons">
+        <button onclick="changeFanSpeed()">FAN</button>
+        <button>MODE</button>
+        <button>CLOCK</button>
+        <button>TIMER</button>
+        <button>BLOW</button>
+        <button>AUTO</button>
+        <button>LIGHT</button>
+        <button onclick="tempDegree()">TEMP</button>
+        <button>TURBO</button>
+        <button>SLEEP</button>
+      </div>
+    </div>
+
+    <button id="calculateBtn" onclick="task5()">task num 5</button>
+    
+    <script src="./index.js"></script>
+  </body>
+</html>
